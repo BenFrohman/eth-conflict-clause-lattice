@@ -23,3 +23,7 @@ keywords:
   - Lean 4
   - Step-Counting Monad
   - Algorithmic Provenance
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23747591
+    description: 'Zenodo concept DOI (all versions): Homological Certificate Topologies on Conflict-Clause Poset Lattices: A Lean 4–Verified Step-Counting Framework for Sub-Exponential 3-SAT Cost Bounds (ConflictClauseLattice v1.1.1)'
