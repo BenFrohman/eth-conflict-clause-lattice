@@ -4,6 +4,17 @@
 [![Lean 4](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/workflows/lean.yml)
 
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47107750717-3b470d15/](certificates/kernel-certificate-run47107750717-3b470d15/) holds the unmodified CI artifact from [run 47107750717](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/runs/47107750717) on commit `3b470d15` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (1984 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 69 theorems in 4 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 5 of 5 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 41794839338, run 43937903749) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `559fd9a`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **69 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 5 of 5 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/runs/43937903749)).
@@ -13,7 +24,7 @@
 [![lean_action_ci.yml](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/workflows/lean_action_ci.yml/badge.svg?branch=main)](https://github.com/BenFrohman/eth-conflict-clause-lattice/actions/workflows/lean_action_ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Lean v4.30.0-rc1](https://img.shields.io/badge/Lean-v4.30.0--rc1-purple.svg)](lean-toolchain)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23782560-blue.svg)](https://doi.org/10.5281/zenodo.23782560)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23845207-blue.svg)](https://doi.org/10.5281/zenodo.23845207)
 
 **Author:** Benjamin Stanley Frohman ([@BenFrohman](https://github.com/BenFrohman), ORCID [0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718))
 
